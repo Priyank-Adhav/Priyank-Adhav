@@ -14,8 +14,6 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/projects.svg"/><img src="assets/projects.svg" alt="Selected projects" width="100%"/></picture>
 
-[Local RAG](https://github.com/Priyank-Adhav/Enterprise-Local-RAG-Pipeline) · [Course recommendation system](https://github.com/Priyank-Adhav/course-recommendation-system) · [NFT ticketing](https://github.com/Priyank-Adhav/Decentralized-Event-Ticketing) · [FRA Atlas](https://github.com/Priyank-Adhav/sih-fra-platform)
-
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/activity.svg"/><img src="assets/activity.svg" alt="Activity" width="100%"/></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack.svg"/><img src="assets/stack.svg" alt="Stack" width="100%"/></picture>
