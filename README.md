@@ -19,3 +19,9 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack.svg"/><img src="assets/stack.svg" alt="Stack" width="100%"/></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/footer.svg"/><img src="assets/footer.svg" alt="Priyank Adhav" width="100%"/></picture>
+
+<div align="center">
+
+<img src="https://komarev.com/ghpvc/?username=Priyank-Adhav&label=PROFILE+VIEWS&color=111111&style=flat-square" alt="Profile views"/>
+
+</div>
