@@ -36,14 +36,12 @@
 
 </div>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/activity.svg"/><img src="assets/activity.svg" alt="Activity" width="100%"/></picture>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack.svg"/><img src="assets/stack.svg" alt="Stack" width="100%"/></picture>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/footer.svg"/><img src="assets/footer.svg" alt="Priyank Adhav" width="100%"/></picture>
-
-<div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=Priyank-Adhav&label=PROFILE+VIEWS&color=111111&style=flat-square" alt="Profile views"/>
-
+<div>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/dark/stack-small.svg"/>
+  <source media="(max-width: 600px)" srcset="assets/stack-small.svg"/>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack.svg"/>
+  <img src="assets/stack.svg" alt="Toolkit. Python, TypeScript, Java, Node.js, React, Next.js, FastAPI, PyTorch, Docker, PostgreSQL, AWS, Git." width="100%"/>
+</picture>
+<a href="https://www.priyank-adhav.me/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/footer.svg"/><img src="assets/footer.svg" alt="I got carried away... Visit my portfolio ↗" width="100%"/></picture></a>
 </div>
