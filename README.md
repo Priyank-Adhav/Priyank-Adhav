@@ -45,3 +45,9 @@
 </picture>
 <a href="https://www.priyank-adhav.me/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/footer.svg"/><img src="assets/footer.svg" alt="I got carried away... Visit my portfolio ↗" width="100%"/></picture></a>
 </div>
+
+<div align="center">
+
+<img src="https://komarev.com/ghpvc/?username=Priyank-Adhav&label=PROFILE+VIEWS&color=111111&style=flat-square" alt="Profile views"/>
+
+</div>
